@@ -2,6 +2,11 @@
 
 Control your Windows mouse with hand gestures, using only a webcam. Built with Python, OpenCV and MediaPipe.
 
+## Download
+
+[Download AirMouse.exe](https://github.com/kendrick-mufasa/Air-Mouse/releases/latest/download/AirMouse.exe)
+
+Windows only. The app is unsigned, so Windows may warn about it or block it.
 ## Requirements
 
 - Windows
