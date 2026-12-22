@@ -1,0 +1,5 @@
+.venv311/
+__pycache__/
+build/
+dist/
+*.spec
